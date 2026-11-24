@@ -547,6 +547,107 @@ These Terms are governed by the laws of the Republic of South Africa. Consumer r
 Contact
 Questions about these Terms? Email theolin.nadasen@gmail.com.`
     }
+  },
+  {
+    id: "sawbuck",
+    name: "Sawbuck",
+    description: "A wood shop calculator for Android. Board foot, tape-measure fractions, cut lists, spacing, stairs and wood movement - nine tools that run entirely offline, with no ads, no account and one honest price.",
+    image: "/sawbuck_icon.png",
+    tags: ["Tools", "Productivity", "Mobile App", "Android", "Offline"],
+    hasDetailPage: true,
+    hasPrivacyPolicy: true,
+    hasTermsOfService: true,
+    detailContent: {
+      overview: "Sawbuck is a wood shop calculator built for the bench. Nine tools in one offline app: an exact fraction calculator that reads like a tape measure, a board foot calculator with cost and a running lumber tally, a cut list that accounts for blade kerf, a baluster and spindle spacing calculator, a stair stringer calculator with a diagram, mitre and polygon angles, roof pitch, wood movement for 22 species, and a nominal-versus-actual lumber reference. It runs entirely offline, with no account, no ads and no in-app purchases.",
+      features: [
+        "Fraction calculator that reads like a tape measure - exact, never rounded",
+        "Board foot calculator with cost per board foot or per piece, tally and waste allowance",
+        "Cut list that accounts for blade kerf and estimates the boards to buy",
+        "Baluster, spindle, slat and shelf-pin spacing - equal gaps or on-centre",
+        "Stair stringer calculator with a side-view diagram and a riser check",
+        "Mitre angle for any corner, polygon frames, and roof pitch",
+        "Wood movement calculator for 22 species, flat-sawn or quarter-sawn",
+        "Nominal versus actual lumber and plywood sizes, plus a unit converter",
+        "Imperial and metric side by side, switchable at any time",
+        "Works completely offline - no internet permission, no account, no tracking",
+        "No ads and no in-app purchases - one honest one-time price"
+      ],
+      technologies: ["Flutter"],
+      privacyPolicy: `Overview
+Sawbuck ("the App") is an offline woodworking calculator. Every calculation runs on your device. The App has no internet permission, no account, and no analytics or advertising. This policy explains what is stored, where it is stored, and what is not collected.
+
+Data Collection
+The App collects no personal data. There is no analytics, advertising, crash-reporting, or social SDK, and the App makes no network requests of its own. Specifically, the App does not collect your name, email address, phone number, device identifiers, advertising ID, location, contacts, or usage statistics.
+
+What You Enter
+Measurements, calculations, your lumber tally, and your settings (unit system, fraction precision, default kerf, and waste allowance) are stored only in local storage on your device, using Android SharedPreferences. This information never leaves your device. There is no server, no backup service, and no sync.
+
+Purchase
+The App is sold for a one-time price through Google Play. Payment is handled entirely by Google Play. We never see or store your payment details, card number, or billing address. Google's handling of payment data is governed by Google's own privacy policy. There is nothing to purchase inside the App.
+
+Data Retention and Deletion
+All App data lives on your device. You can remove it by clearing the App's storage in Android settings or by uninstalling the App. Uninstalling removes the local tally and settings permanently; no copy is held by us.
+
+Children's Privacy
+The App is not directed at children and does not knowingly collect information from anyone, including children under 13.
+
+Third-Party Services
+There are no third-party services in the App. The only third party involved is Google Play, which distributes the App and processes the purchase.
+
+Changes to This Policy
+If this policy changes, the "Last updated" date will be revised. Material changes will be reflected in an app update.
+
+Contact
+If you have any questions about this privacy policy, please contact us at: theolin.nadasen@gmail.com`,
+      termsOfService: `Terms of Service for Sawbuck
+
+Last updated: 24 November 2026
+
+Agreement
+These Terms of Service ("Terms") form an agreement between you and the developer of Sawbuck ("the App", "we", "us"). By downloading, installing, or using the App you accept these Terms. If you do not agree, please uninstall the App and do not use it.
+
+Who we are
+The App is published by Code With Me, an independent software business operated by Theolin Nadasen in South Africa. You can reach us at theolin.nadasen@gmail.com. Our trader details are those declared to Google Play on our store listing.
+
+Licence to use the App
+We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the App on devices you own or control, for private, non-commercial use. The App is distributed through Google Play, so Google Play's own terms also apply to your download and use of the store.
+
+What the App does
+Sawbuck is an offline woodworking calculator. It performs fraction maths, board foot and lumber cost calculations, cut-list estimates, spacing calculations, stair, mitre and roof pitch calculations, wood movement estimates, and unit conversions. All processing happens locally on your device. The App does not require an internet connection, and there is nothing to purchase inside it.
+
+Price and refunds
+The App is sold for a one-time price through Google Play. There is no subscription and no in-app purchase. Prices are shown on the store listing and may change. Refunds are handled by Google Play under its refund policy.
+
+Measurement and calculation disclaimer
+The App is a planning and calculation aid, not a certified measuring instrument, engineer, or building-code authority. Results depend entirely on the values you enter and on the assumptions built into each calculator - for example kerf width, waste allowance, nominal versus actual lumber sizes, and species shrinkage data. Wood is not uniform, manufacturers' dimensions vary, and blades, machines and materials differ. Always verify measurements, kerf, stock, tool setup and cut sequence before cutting or ordering material, and consult a qualified professional for structural, load-bearing or code-regulated work. We are not responsible for miscut material, wasted stock, missed orders, or any loss arising from reliance on a result.
+
+Your data
+Everything you enter is stored locally on your device. We hold no copy, so we cannot recover your tally or settings if you clear the App's storage, uninstall the App, or lose your device. Keep your own record of anything important.
+
+Acceptable use
+You agree not to modify, hack, or tamper with the App; not to reverse engineer, decompile, resell, or redistribute it; and not to use it for any unlawful purpose.
+
+Availability and changes
+We may update, change, or discontinue the App or any of its features. We do not guarantee uninterrupted availability, that the App will work on every device or Android version, or that every input will be accepted.
+
+Disclaimer
+The App is provided "as is" and "as available", without warranties of any kind, whether express or implied, including fitness for a particular purpose or that calculations will be free of error. You use the App at your own risk.
+
+Limitation of liability
+To the maximum extent permitted by law, we are not liable for any indirect, incidental, or consequential loss, including miscut material, wasted stock, incorrect orders, project delays, or loss of data, profits, or goodwill arising from your use of the App. Nothing in these Terms limits rights you have under mandatory consumer law in your country.
+
+Termination
+You may stop using the App at any time by uninstalling it. We may end your licence if you breach these Terms. The sections on your data, disclaimers, liability, and governing law survive termination.
+
+Changes to these Terms
+We may update these Terms when the App or the law changes. The revised version will be posted on this page with a new "Last updated" date. Continuing to use the App after a change means you accept the updated Terms.
+
+Governing law
+These Terms are governed by the laws of the Republic of South Africa. Consumer rights you hold under the law of your own country of residence are not affected.
+
+Contact
+Questions about these Terms? Email theolin.nadasen@gmail.com.`
+    }
   }
 ];
 
