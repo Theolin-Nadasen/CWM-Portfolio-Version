@@ -648,6 +648,109 @@ These Terms are governed by the laws of the Republic of South Africa. Consumer r
 Contact
 Questions about these Terms? Email theolin.nadasen@gmail.com.`
     }
+  },
+  {
+    id: "starglass",
+    name: "Starglass",
+    description: "An astronomy watch face for Wear OS. A live solar system on your wrist: planets that keep seconds, minutes and hours, a comet that sweeps the rim, and instrument rails for steps, heart rate and power. Offline, no ads, no account.",
+    image: "/starglass_icon.png",
+    tags: ["Watch Face", "Wear OS", "Astronomy", "Personalization", "Offline"],
+    hasDetailPage: true,
+    hasPrivacyPolicy: true,
+    hasTermsOfService: true,
+    detailContent: {
+      overview: "Starglass is a watch face for Wear OS built as a small orrery. A sun sits at the centre with planets on orbit tracks that actually move: the inner planet keeps the seconds, the middle one the minutes and the outer one the hours, while a comet sweeps the rim once a minute so the seconds are impossible to miss. A machined bezel, a glass highlight, fine orbit tracks and a deep star field are layered so the dial reads as a mechanism rather than a picture. Tilt your wrist and the star field and constellation layer shift at different rates, which gives the face real depth. Two instrument rails carry steps, heart rate and battery power as part of the design, the moon phase and date sit along the top, and one complication slot is yours to fill. In always-on display it drops to the star field, a dim sun and the time, which keeps the information without burning the AMOLED.",
+      features: [
+        "A working orrery - the inner planet keeps seconds, the middle minutes, the outer hours",
+        "A comet that sweeps the rim once a minute, so the seconds always read",
+        "Machined bezel, glass highlight and layered star field for real depth",
+        "Gyro parallax - the sky shifts as you tilt your wrist",
+        "Two instrument rails: steps, heart rate and battery power, designed in rather than borrowed",
+        "Moon phase and date across the top",
+        "One complication slot you can fill with the data you care about",
+        "Always-on display keeps a dim star field, a dim sun and the time",
+        "Nothing runs in the background and no connection is needed",
+        "No ads, no account and no in-app purchases - one honest one-time price"
+      ],
+      technologies: ["Watch Face Format"],
+      privacyPolicy: `Overview
+Starglass ("the App") is a watch face for Wear OS devices. It is a declarative Watch Face Format bundle, so it carries no code of its own, no account, and no analytics or advertising. This policy explains what the App shows, what stays on your device, and what is never collected.
+
+Data Collection
+The App collects no personal data. There is no analytics, advertising, crash-reporting or social SDK, and the App makes no network requests of its own. It does not collect your name, email address, phone number, device identifiers, advertising ID, location, contacts, or usage statistics, and it does not transmit anything anywhere.
+
+What the App Displays
+To draw the face, Wear OS supplies the following values to the watch face on your device: the time and date, the current moon phase, your step count and step goal, your current heart rate and whether the sensor has a reading, the watch battery level and charging state, and the watch's orientation. These values are read on the device, displayed, and nothing else. They are not stored by us and not sent anywhere. If a value is unavailable on your device, it is simply not shown.
+
+Purchase
+The App is sold for a one-time price through Google Play. Payment is handled entirely by Google Play. We never see or store your payment details, card number, or billing address. Google's handling of payment data is governed by Google's own privacy policy. There is nothing to purchase inside the App.
+
+Data Retention and Deletion
+The App stores no data of its own. Your complication choices and watch face settings are stored by Wear OS on your watch. You can change them in the watch face picker, and they are removed when you uninstall the App. We hold no copy of anything.
+
+Children's Privacy
+The App is not directed at children and does not knowingly collect information from anyone, including children under 13.
+
+Third-Party Services
+There are no third-party services in the App. The only third party involved is Google Play, which distributes the App and processes the purchase.
+
+Changes to This Policy
+If this policy changes, the "Last updated" date will be revised. Material changes will be reflected in an app update.
+
+Contact
+If you have any questions about this privacy policy, please contact us at: theolin.nadasen@gmail.com`,
+      termsOfService: `Terms of Service for Starglass
+
+Last updated: 29 November 2026
+
+Agreement
+These Terms of Service ("Terms") form an agreement between you and the developer of Starglass ("the App", "we", "us"). By downloading, installing, or using the App you accept these Terms. If you do not agree, please uninstall the App and do not use it.
+
+Who we are
+The App is published by Code With Me, an independent software business operated by Theolin Nadasen in South Africa. You can reach us at theolin.nadasen@gmail.com. Our trader details are those declared to Google Play on our store listing.
+
+Licence to use the App
+We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the App on devices you own or control, for private, non-commercial use. The App is distributed through Google Play, so Google Play's own terms also apply to your download and use of the store.
+
+What the App does
+Starglass is a watch face for Wear OS. It displays the time and date, a moon phase, a graphical solar system whose parts move to mark seconds, minutes and hours, and readouts drawn from data Wear OS supplies on your device, such as steps, heart rate and battery level. It needs a compatible Wear OS device, an internet connection is not required, and there is nothing to purchase inside it.
+
+Price and refunds
+The App is sold for a one-time price through Google Play. There is no subscription and no in-app purchase. Prices are shown on the store listing and may change. Refunds are handled by Google Play under its refund policy.
+
+Health information disclaimer
+Any heart rate or activity figure shown on the watch face is reproduced from your watch's own sensors. The App is not a medical device, it does not diagnose, treat or monitor any condition, and it is unsuitable for medical use. Do not rely on it for exercise, medical or safety decisions, and consult a qualified professional for health matters.
+
+Accuracy and battery disclaimer
+The watch face is decorative and informational. Displayed values depend on your device, its sensors and the data Wear OS provides, and may be delayed, unavailable or inaccurate. Always-on display and sensor use can affect battery life. Verify anything important by other means.
+
+Your data
+Everything the App displays is processed on your device. We hold no copy of any data, so we cannot recover anything you lose by clearing the App's storage, uninstalling the App, or losing your device.
+
+Acceptable use
+You agree not to modify, hack, or tamper with the App; not to reverse engineer, decompile, resell, or redistribute it; and not to use it for any unlawful purpose.
+
+Availability and changes
+We may update, change, or discontinue the App or any of its features. We do not guarantee uninterrupted availability, or that the App will work on every device or Wear OS version.
+
+Disclaimer
+The App is provided "as is" and "as available", without warranties of any kind, whether express or implied, including fitness for a particular purpose. You use the App at your own risk.
+
+Limitation of liability
+To the maximum extent permitted by law, we are not liable for any indirect, incidental, or consequential loss, including loss of data, profits or goodwill arising from your use of the App. Nothing in these Terms limits rights you have under mandatory consumer law in your country.
+
+Termination
+You may stop using the App at any time by uninstalling it. We may end your licence if you breach these Terms. The sections on your data, disclaimers, liability, and governing law survive termination.
+
+Changes to these Terms
+We may update these Terms when the App or the law changes. The revised version will be posted on this page with a new "Last updated" date. Continuing to use the App after a change means you accept the updated Terms.
+
+Governing law
+These Terms are governed by the laws of the Republic of South Africa. Consumer rights you hold under the law of your own country of residence are not affected.
+
+Contact
+Questions about these Terms? Email theolin.nadasen@gmail.com.`
+    }
   }
 ];
 
