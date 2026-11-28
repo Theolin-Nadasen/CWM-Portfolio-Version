@@ -718,11 +718,8 @@ Starglass is a watch face for Wear OS. It displays the time and date, a moon pha
 Price and refunds
 The App is sold for a one-time price through Google Play. There is no subscription and no in-app purchase. Prices are shown on the store listing and may change. Refunds are handled by Google Play under its refund policy.
 
-Health information disclaimer
-Any heart rate or activity figure shown on the watch face is reproduced from your watch's own sensors. The App is not a medical device, it does not diagnose, treat or monitor any condition, and it is unsuitable for medical use. Do not rely on it for exercise, medical or safety decisions, and consult a qualified professional for health matters.
-
-Accuracy and battery disclaimer
-The watch face is decorative and informational. Displayed values depend on your device, its sensors and the data Wear OS provides, and may be delayed, unavailable or inaccurate. Always-on display and sensor use can affect battery life. Verify anything important by other means.
+Accuracy and battery
+The watch face is decorative and informational. Heart rate and activity figures are shown just as your watch reports them - we do not measure, store or interpret them. Displayed values depend on your device, its sensors and the data Wear OS provides, and may be delayed, unavailable or inaccurate. Always-on display and sensor use can affect battery life, so verify anything important by other means.
 
 Your data
 Everything the App displays is processed on your device. We hold no copy of any data, so we cannot recover anything you lose by clearing the App's storage, uninstalling the App, or losing your device.
