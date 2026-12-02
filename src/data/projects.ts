@@ -748,6 +748,114 @@ These Terms are governed by the laws of the Republic of South Africa. Consumer r
 Contact
 Questions about these Terms? Email theolin.nadasen@gmail.com.`
     }
+  },
+  {
+    id: "gigsong",
+    name: "Gigsong",
+    description: "A songbook and chord chart app for Android. Chords over lyrics, transpose and capo, hands-free auto-scroll and setlists - everything a gigging musician needs on stage, entirely offline, with no ads, no account and one honest price.",
+    image: "/gigsong_icon.png",
+    tags: ["Music", "Tools", "Mobile App", "Android", "Offline"],
+    hasDetailPage: true,
+    hasPrivacyPolicy: true,
+    hasTermsOfService: true,
+    detailContent: {
+      overview: "Gigsong is a songbook for working musicians. Write or import a chord chart and the chords sit right above the words, the way you read them on paper. Change the key with one tap and every chord in the song moves with you; set a capo and the chord shapes update to match. Auto-scroll keeps the song moving at your speed while your hands stay on the instrument, and setlists page through the whole gig from one screen. It reads ChordPro files, plain text, PDFs and photos of charts, and it arrives with a starter songbook of public-domain songs. It runs entirely offline, with no account, no ads and no in-app purchases.",
+      features: [
+        "Chord charts with the chords sitting directly above the words",
+        "Transpose to any key in one tap - every chord in the song moves together",
+        "Capo mode - set the capo fret and the chord shapes update to match",
+        "Hands-free auto-scroll with adjustable speed, and text size to suit the room",
+        "Setlists with drag-to-reorder and a Play mode that pages through the whole set",
+        "Import ChordPro (.cho, .crd, .chordpro), plain text, PDF or a photo of a chart",
+        "Imported files are copied into the app, so they keep working if the original moves",
+        "PDFs and images open page by page, with a tap to zoom",
+        "Light and dark stage modes, and a tap on the chart hides the controls for maximum reading room",
+        "Keeps the screen awake while you play",
+        "Works completely offline - no internet permission, no account, no tracking",
+        "No ads and no in-app purchases - one honest one-time price"
+      ],
+      technologies: ["Flutter"],
+      privacyPolicy: `Overview
+Gigsong ("the App") is an offline songbook and chord chart app for musicians. Everything it does happens on your device. The App has no internet permission, no account, and no analytics or advertising. This policy explains what is stored, where it is stored, and what is never collected.
+
+Data Collection
+The App collects no personal data. There is no analytics, advertising, crash-reporting or social SDK, and the App makes no network requests of its own. Specifically, the App does not collect your name, email address, phone number, device identifiers, advertising ID, location, contacts, or usage statistics.
+
+What You Enter
+Your songs, chord charts, setlists, favourites and settings are stored only in the App's private storage on your device. This information never leaves your device. There is no server, no backup service, and no sync.
+
+Files You Import
+When you import a file, the App opens the Android system file picker, which shows only the files you choose. The App does not browse your storage and requests no storage permission. Each imported file is copied into the App's private storage so it keeps working if the original is moved or deleted. Imported files stay on your device and are never uploaded anywhere.
+
+Screen and Power
+If you leave it enabled, the App keeps the screen on while a song is open so the chart stays readable while you play. This uses Android's wake lock. Nothing about your device is read or sent for this.
+
+Purchase
+The App is sold for a one-time price through Google Play. Payment is handled entirely by Google Play. We never see or store your payment details, card number, or billing address. Google's handling of payment data is governed by Google's own privacy policy. There is nothing to purchase inside the App.
+
+Data Retention and Deletion
+All App data lives on your device. You can remove a song or setlist inside the App at any time, remove everything by clearing the App's storage in Android settings, or uninstall the App, which deletes it permanently. No copy is held by us.
+
+Children's Privacy
+The App is not directed at children and does not knowingly collect information from anyone, including children under 13.
+
+Third-Party Services
+There are no third-party services in the App. The only third party involved is Google Play, which distributes the App and processes the purchase.
+
+Changes to This Policy
+If this policy changes, the "Last updated" date will be revised. Material changes will be reflected in an app update.
+
+Contact
+If you have any questions about this privacy policy, please contact us at: theolin.nadasen@gmail.com`,
+      termsOfService: `Terms of Service for Gigsong
+
+Last updated: 3 December 2026
+
+Agreement
+These Terms of Service ("Terms") form an agreement between you and the developer of Gigsong ("the App", "we", "us"). By downloading, installing, or using the App you accept these Terms. If you do not agree, please uninstall the App and do not use it.
+
+Who we are
+The App is published by Code With Me, an independent software business operated by Theolin Nadasen in South Africa. You can reach us at theolin.nadasen@gmail.com. Our trader details are those declared to Google Play on our store listing.
+
+Licence to use the App
+We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the App on devices you own or control, for private, non-commercial use. The App is distributed through Google Play, so Google Play's own terms also apply to your download and use of the store.
+
+What the App does
+Gigsong is an offline songbook and chord chart app. It displays chords above lyrics, transposes chord symbols, adjusts chord shapes for a capo, scrolls a chart automatically, opens PDF and image charts, and organises songs into setlists. All processing happens locally on your device. The App does not require an internet connection, and there is nothing to purchase inside it.
+
+Price and refunds
+The App is sold for a one-time price through Google Play. There is no subscription and no in-app purchase. Prices are shown on the store listing and may change. Refunds are handled by Google Play under its refund policy.
+
+Charts and content
+The App displays the charts and files that you write or import. We do not supply, check or endorse the content of those charts, and we do not grant any rights to the songs, lyrics or music they may describe. You are responsible for making sure you have the right to keep and view the material you store in the App. Transposition and capo adjustments are calculated automatically from the chord symbols in a chart. They are a helpful aid, not a guarantee that a chart is correct or complete for your instrument or arrangement.
+
+Your data
+Everything you enter or import is stored locally on your device. We hold no copy, so we cannot recover your songbook if you clear the App's storage, uninstall the App, or lose your device. Keep your own backup of anything important.
+
+Acceptable use
+You agree not to modify, hack, or tamper with the App; not to reverse engineer, decompile, resell, or redistribute it; and not to use it for any unlawful purpose.
+
+Availability and changes
+We may update, change, or discontinue the App or any of its features. We do not guarantee uninterrupted availability, or that the App will work on every device or Android version.
+
+Disclaimer
+The App is provided "as is" and "as available", without warranties of any kind, whether express or implied, including fitness for a particular purpose. You use the App at your own risk.
+
+Limitation of liability
+To the maximum extent permitted by law, we are not liable for any indirect, incidental, or consequential loss, including a missed cue, a wrong chord on stage, or loss of data, profits or goodwill arising from your use of the App. Nothing in these Terms limits rights you have under mandatory consumer law in your country.
+
+Termination
+You may stop using the App at any time by uninstalling it. We may end your licence if you breach these Terms. The sections on your data, disclaimers, liability, and governing law survive termination.
+
+Changes to these Terms
+We may update these Terms when the App or the law changes. The revised version will be posted on this page with a new "Last updated" date. Continuing to use the App after a change means you accept the updated Terms.
+
+Governing law
+These Terms are governed by the laws of the Republic of South Africa. Consumer rights you hold under the law of your own country of residence are not affected.
+
+Contact
+Questions about these Terms? Email theolin.nadasen@gmail.com.`
+    }
   }
 ];
 
