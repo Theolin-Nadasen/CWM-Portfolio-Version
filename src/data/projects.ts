@@ -650,6 +650,111 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     }
   },
   {
+    id: "strongtower",
+    name: "Strong Tower",
+    description: "An offline King James study Bible for Android. Four classic commentaries, cross-references, Strong's word tags, Easton and Smith dictionaries, notes, highlights and reading plans. No account, no ads, no in-app purchases.",
+    image: "/strongtower_icon.png",
+    tags: ["Bible", "Books", "Reference", "Mobile App", "Android", "Offline"],
+    hasDetailPage: true,
+    hasPrivacyPolicy: true,
+    hasTermsOfService: true,
+    detailContent: {
+      overview: "Strong Tower is an offline King James study Bible built for the desk and the pew. It carries the complete KJV text plus the Berean Standard Bible, the World English Bible and the American Standard Version, four public-domain commentaries, 118,000 cross-references, Strong's word tags, Easton and Smith dictionaries, offline search, notes, highlights and bookmarks, and three reading plans. It runs entirely offline, with no account, no ads and no in-app purchases.",
+      features: [
+        "Complete KJV text, with BSB, WEB and ASV for comparison",
+        "Four public-domain commentaries: Matthew Henry, Jamieson Fausset and Brown, Adam Clarke, and John Gill",
+        "118,000 cross-references from the Treasury of Scripture Knowledge and OpenBible",
+        "Strong's word tags on the KJV, with Easton and Smith dictionaries",
+        "Offline search across the selected translation",
+        "Six highlight colours, bookmarks and a note editor on any verse",
+        "Reading plans: Bible in a year, New Testament in 90 days, Psalms and Proverbs in 30 days",
+        "Works completely offline, with no internet permission",
+        "No ads, no account and no in-app purchases, one honest one-time price"
+      ],
+      technologies: ["Flutter"],
+      privacyPolicy: `Overview
+Strong Tower ("the App") is an offline King James study Bible for Android. The Bible text, commentaries, cross-references and dictionaries are stored inside the App, and your notes, highlights, bookmarks and reading plan progress are stored only on your device. The App has no account, no ads, no in-app purchases, and no internet permission.
+
+Data Collection
+The App collects no personal data. There is no analytics, advertising, crash-reporting, or social SDK, and the App makes no network requests of its own. The App does not collect your name, email address, phone number, device identifiers, advertising ID, location, contacts, or usage statistics.
+
+What You Enter
+Your notes, highlights, bookmarks, tags and reading plan progress are stored only in a local database on your device. This information never leaves your device. There is no server, no backup service and no sync.
+
+Settings
+Your reading settings, such as translation, theme and last reading position, are stored only in local storage on your device. Uninstalling the App removes them.
+
+Purchase
+The App is sold for a one-time price through Google Play. Payment is handled entirely by Google Play. We never see or store your payment details, card number, or billing address. Google's handling of payment data is governed by Google's own privacy policy. There is nothing to purchase inside the App.
+
+Data Retention and Deletion
+All App data lives on your device. You can remove it by clearing the App's storage in Android settings or by uninstalling the App. Uninstalling removes your notes, highlights, bookmarks and plan progress permanently; no copy is held by us.
+
+Children's Privacy
+The App is not directed at children and does not knowingly collect information from anyone, including children under 13.
+
+Third-Party Services
+There are no third-party services in the App. The only third party involved is Google Play, which distributes the App and processes the purchase.
+
+Bible Text and Sources
+The Bible translations, commentaries, cross-references and dictionaries in the App are public-domain works imported from named sources. The App does not rewrite the scripture. A full list of sources and licences is available inside the App.
+
+Changes to This Policy
+If this policy changes, the "Last updated" date will be revised. Material changes will be reflected in an app update.
+
+Contact
+If you have any questions about this privacy policy, please contact us at: theolin.nadasen@gmail.com`,
+      termsOfService: `Terms of Service for Strong Tower
+
+Last updated: 5 December 2026
+
+Agreement
+These Terms of Service ("Terms") form an agreement between you and the developer of Strong Tower ("the App", "we", "us"). By downloading, installing, or using the App you accept these Terms. If you do not agree, please uninstall the App and do not use it.
+
+Who we are
+The App is published by Code With Me, an independent software business operated by Theolin Nadasen in South Africa. You can reach us at theolin.nadasen@gmail.com. Our trader details are those declared to Google Play on our store listing.
+
+Licence to use the App
+We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use the App on devices you own or control, for private, non-commercial use. The App is distributed through Google Play, so Google Play's own terms also apply to your download and use of the store.
+
+What the App does
+Strong Tower is an offline King James study Bible. It includes the KJV, BSB, WEB and ASV translations, four public-domain commentaries, cross-references, Strong's word tags, Easton and Smith dictionaries, search, notes, highlights, bookmarks and reading plans. All text and all processing live on your device. The App does not require an internet connection, and there is nothing to purchase inside it.
+
+Price and refunds
+The App is sold for a one-time price through Google Play. There is no subscription and no in-app purchase. Prices are shown on the store listing and may change. Refunds are handled by Google Play under its refund policy.
+
+Bible text and content disclaimer
+The Bible translations, commentaries, cross-references and dictionaries are public-domain works from named sources, provided for reading and study. The App is a study aid, not a church, a pastor, or a scholarly authority, and it does not provide pastoral, theological, legal, or medical advice. Commentary reflects the views of its historical authors, not ours. The King James Version is public domain outside the United Kingdom. Always check the text against your own reference Bible and consult a qualified person for matters of faith or conscience.
+
+Your data
+Everything you write is stored locally on your device. We hold no copy, so we cannot recover your notes, highlights, bookmarks or reading plan progress if you clear the App's storage, uninstall the App, or lose your device. Keep your own record of anything important.
+
+Acceptable use
+You agree not to modify, hack, or tamper with the App; not to reverse engineer, decompile, resell, or redistribute it; and not to use it for any unlawful purpose.
+
+Availability and changes
+We may update, change, or discontinue the App or any of its features. We do not guarantee uninterrupted availability, or that the App will work on every device or Android version.
+
+Disclaimer
+The App is provided "as is" and "as available", without warranties of any kind, whether express or implied, including fitness for a particular purpose or that the text will be free of error. You use the App at your own risk.
+
+Limitation of liability
+To the maximum extent permitted by law, we are not liable for any indirect, incidental, or consequential loss, including loss of data, notes, progress, profits, or goodwill arising from your use of the App. Nothing in these Terms limits rights you have under mandatory consumer law in your country.
+
+Termination
+You may stop using the App at any time by uninstalling it. We may end your licence if you breach these Terms. The sections on your data, disclaimers, liability, and governing law survive termination.
+
+Changes to these Terms
+We may update these Terms when the App or the law changes. The revised version will be posted on this page with a new "Last updated" date. Continuing to use the App after a change means you accept the updated Terms.
+
+Governing law
+These Terms are governed by the laws of the Republic of South Africa. Consumer rights you hold under the law of your own country of residence are not affected.
+
+Contact
+Questions about these Terms? Email theolin.nadasen@gmail.com.`
+    }
+  },
+  {
     id: "starglass",
     name: "Starglass",
     description: "An astronomy watch face for Wear OS. A live solar system on your wrist: planets that keep seconds, minutes and hours, a comet that sweeps the rim, and instrument rails for steps, heart rate and power. Offline, no ads, no account.",
