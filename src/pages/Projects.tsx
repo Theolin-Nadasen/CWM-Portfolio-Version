@@ -7,11 +7,12 @@ import {
   Code2,
   FileJson,
   Mic,
+  Smartphone,
   Sparkles,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { projects } from '../data/projects';
-import { apifyActors, moreBuilds } from '../data/more';
+import { apifyActors, moreBuilds, PLAY_DEVELOPER_URL } from '../data/more';
 import type { BuildItem } from '../data/more';
 import ProjectCard from '../components/ProjectCard';
 import { getProjectCategory } from '../lib/projects';
@@ -97,6 +98,16 @@ export default function Projects() {
             Apps, games, watch faces and web tools — plus the AI Actors and experiments that live beyond the
             app stores.
           </p>
+          <a
+            href={PLAY_DEVELOPER_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-ghost mt-7 group"
+          >
+            <Smartphone className="h-4 w-4" />
+            View developer page on Google Play
+            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </a>
         </div>
       </section>
 

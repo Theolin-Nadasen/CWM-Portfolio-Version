@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, ExternalLink } from 'lucide-react';
 import type { Project } from '../data/projects';
-import { getProjectCategory } from '../lib/projects';
+import { getProjectCategory, isPlayStoreUrl } from '../lib/projects';
 
 export default function ProjectCard({ project }: { project: Project }) {
   const category = getProjectCategory(project);
@@ -38,7 +38,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           ))}
         </div>
 
-        <div className="mt-auto pt-5">
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-5">
           {project.hasDetailPage ? (
             <Link
               to={`/projects/${project.id}`}
@@ -56,6 +56,18 @@ export default function ProjectCard({ project }: { project: Project }) {
             >
               Visit project
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+          )}
+
+          {project.hasDetailPage && project.externalUrl && (
+            <a
+              href={project.externalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs font-medium text-slate-300 transition-colors hover:border-gold/40 hover:text-gold"
+            >
+              {isPlayStoreUrl(project.externalUrl) ? 'Google Play' : 'Visit site'}
+              <ExternalLink className="h-3.5 w-3.5" />
             </a>
           )}
         </div>

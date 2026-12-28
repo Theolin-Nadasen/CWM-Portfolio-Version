@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import { Github, Linkedin, Twitter, Youtube, Mail, ArrowUpRight } from 'lucide-react';
 import Logo from './Logo';
+import { PLAY_DEVELOPER_URL } from '../data/more';
+import { AMAZON_AUTHOR_URL } from '../data/books';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -20,6 +22,8 @@ export default function Footer() {
   ];
 
   const elsewhere = [
+    { href: PLAY_DEVELOPER_URL, label: 'Google Play developer page' },
+    { href: AMAZON_AUTHOR_URL, label: 'Amazon author page' },
     { href: 'https://apify.com/accountable_neighbor_jpt', label: 'Apify profile' },
     { href: 'https://chromatonemedia.gumroad.com/', label: 'ChromaTone Media' },
     { href: 'https://www.etsy.com/shop/CwmTheo', label: 'CwmTheo on Etsy' },

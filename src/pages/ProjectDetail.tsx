@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, Check, ChevronRight, ExternalLink, FileText, Shield } from 'lucide-react';
 import { getProjectById } from '../data/projects';
-import { getProjectCategory } from '../lib/projects';
+import { getProjectCategory, isPlayStoreUrl } from '../lib/projects';
 
 export default function ProjectDetail() {
   const { id } = useParams<{ id: string }>();
@@ -79,7 +79,7 @@ export default function ProjectDetail() {
                 className="btn-gold group shrink-0"
               >
                 <ExternalLink className="h-4 w-4" />
-                Visit live site
+                {isPlayStoreUrl(project.externalUrl) ? 'View on Google Play' : 'Visit live site'}
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
             )}

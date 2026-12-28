@@ -13,6 +13,7 @@ import {
   Twitter,
   Youtube,
 } from 'lucide-react';
+import { PLAY_DEVELOPER_URL } from '../data/more';
 
 const highlights = [
   {
@@ -164,6 +165,17 @@ export default function About() {
                 <li className="flex items-start gap-3">
                   <Youtube className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                   <span className="text-slate-300">2.9k subscribers on YouTube</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Smartphone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                  <a
+                    href={PLAY_DEVELOPER_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-slate-300 underline decoration-white/20 underline-offset-4 transition-colors hover:text-gold hover:decoration-gold/50"
+                  >
+                    All apps on Google Play
+                  </a>
                 </li>
               </ul>
             </div>

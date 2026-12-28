@@ -1,5 +1,6 @@
 import { ArrowUpRight, BookOpen } from 'lucide-react';
 import {
+  AMAZON_AUTHOR_URL,
   bookSeries,
   GOODREADS_AUTHOR_URL,
   KOBO_AUTHOR_URL,
@@ -25,13 +26,17 @@ export default function Books() {
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-400 sm:text-base">
             Cozy isekai fantasy, slow-burn romance and gothic fantasy — seventeen novels and novellas about
-            ordinary people thrown into extraordinary worlds. Available wide on Kobo, Apple Books, Barnes
-            &amp; Noble and more.
+            ordinary people thrown into extraordinary worlds. Available on Amazon Kindle, Kobo, Apple Books,
+            Barnes &amp; Noble and more.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <a href={KOBO_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-gold group">
-              Browse on Kobo
+            <a href={AMAZON_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-gold group">
+              Browse on Amazon
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+            <a href={KOBO_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+              Kobo
+              <ArrowUpRight className="h-4 w-4" />
             </a>
             <a href={GOODREADS_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost">
               Goodreads
@@ -98,11 +103,15 @@ export default function Books() {
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-400 sm:text-base">
               Follow along on Goodreads to see what&apos;s publishing next, or browse the full catalogue on
-              Kobo.
+              Amazon Kindle or Kobo.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <a href={KOBO_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-gold">
-                Browse on Kobo
+              <a href={AMAZON_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-gold">
+                Browse on Amazon
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+              <a href={KOBO_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+                Kobo
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a href={GOODREADS_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost">

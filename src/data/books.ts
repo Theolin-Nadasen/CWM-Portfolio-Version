@@ -16,8 +16,13 @@ const koboSearch = (query: string) =>
   `https://www.kobo.com/za/en/search?query=${encodeURIComponent(query)}`;
 
 export const KOBO_AUTHOR_URL = koboSearch("Theolin Nadasen");
+export const AMAZON_AUTHOR_URL =
+  "https://www.amazon.com/stores/Theolin-Nadasen/author/B0GPRHB484";
 export const GOODREADS_AUTHOR_URL =
   "https://www.goodreads.com/author/show/54589616.Theolin_Nadasen";
+
+export const amazonSearch = (query: string) =>
+  `https://www.amazon.com/s?k=${encodeURIComponent(query)}&i=digital-text`;
 
 export const books: Book[] = [
   {

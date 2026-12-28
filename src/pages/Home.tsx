@@ -12,7 +12,7 @@ import {
   Youtube,
 } from 'lucide-react';
 import { projects } from '../data/projects';
-import { featuredBooks, KOBO_AUTHOR_URL } from '../data/books';
+import { AMAZON_AUTHOR_URL, featuredBooks, KOBO_AUTHOR_URL } from '../data/books';
 import { apifyActors, storefronts, youtubeChannel } from '../data/more';
 import ProjectCard from '../components/ProjectCard';
 
@@ -231,6 +231,10 @@ export default function Home() {
                   Explore all books
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Link>
+                <a href={AMAZON_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+                  Amazon
+                  <ArrowUpRight className="h-4 w-4" />
+                </a>
                 <a href={KOBO_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost">
                   Kobo
                   <ArrowUpRight className="h-4 w-4" />

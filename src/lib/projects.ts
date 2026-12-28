@@ -6,3 +6,7 @@ export function getProjectCategory(project: Project): string {
   if (project.tags.includes('Web App')) return 'Web tools';
   return 'Apps';
 }
+
+export function isPlayStoreUrl(url?: string): boolean {
+  return Boolean(url && url.includes('play.google.com'));
+}

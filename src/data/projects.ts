@@ -38,6 +38,7 @@ export const projects: Project[] = [
     image: "/pdf_merge_icon.png",
     tags: ["PDF", "Tools", "Offline", "Mobile App"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.pdftools",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -129,6 +130,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/card_squads_icon.jpg",
     tags: ["Game", "Mobile App", "Android", "In-App Purchases"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.cardsquads.card_squads",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -247,6 +249,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/prism_chain_icon.png",
     tags: ["Game", "Puzzle", "Mobile App", "Android", "In-App Purchases"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.prismchain.prism_chain",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -349,6 +352,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/shard_breaker_icon.png",
     tags: ["Game", "Idle", "Brick Breaker", "Mobile App", "Android", "In-App Purchases"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.shardbreaker",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -452,6 +456,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/submora_icon.png",
     tags: ["Finance", "Productivity", "Mobile App", "Android", "Offline"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.submora",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -555,6 +560,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/sawbuck_icon.png",
     tags: ["Tools", "Productivity", "Mobile App", "Android", "Offline"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.sawbuck",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -656,6 +662,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/strongtower_icon.png",
     tags: ["Bible", "Books", "Reference", "Mobile App", "Android", "Offline"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.strongtower",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -761,6 +768,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/starglass_icon.png",
     tags: ["Watch Face", "Wear OS", "Astronomy", "Personalization", "Offline"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.starglass",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {
@@ -861,6 +869,7 @@ Questions about these Terms? Email theolin.nadasen@gmail.com.`
     image: "/gigsong_icon.png",
     tags: ["Music", "Tools", "Mobile App", "Android", "Offline"],
     hasDetailPage: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.theo.gigsong",
     hasPrivacyPolicy: true,
     hasTermsOfService: true,
     detailContent: {

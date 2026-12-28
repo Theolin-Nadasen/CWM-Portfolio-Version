@@ -1,7 +1,9 @@
 import { ArrowUpRight } from 'lucide-react';
-import type { Book } from '../data/books';
+import { amazonSearch, type Book } from '../data/books';
 
 export default function BookCard({ book }: { book: Book }) {
+  const amazonLink = amazonSearch(`${book.title} Theolin Nadasen`);
+
   return (
     <article id={book.id} className="card card-hover group flex h-full scroll-mt-24 flex-col overflow-hidden">
       <a
@@ -40,15 +42,24 @@ export default function BookCard({ book }: { book: Book }) {
           ))}
         </div>
 
-        <div className="mt-auto pt-5">
+        <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 pt-5">
           <a
-            href={book.link}
+            href={amazonLink}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-gold transition-colors hover:text-gold-soft"
           >
-            Find on Kobo
+            Amazon
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </a>
+          <a
+            href={book.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-300 transition-colors hover:text-gold"
+          >
+            Kobo
+            <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
         </div>
       </div>
